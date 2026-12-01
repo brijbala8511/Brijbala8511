@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Brijbala Jain 👋
+MSc Data Science graduate (University of Essex) based in London, looking for a junior data analyst role.
 
-<!--
-**brijbala8511/Brijbala8511** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
+SQL · Python (Pandas, NumPy) · Excel · Power BI · Tableau
 
-Here are some ideas to get you started:
+## Projects
+- Customer Segmentation & RFM Clustering (link coming soon)
+- Project 2 (coming soon)
+- Project 3 (coming soon)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+- Email: brijbala8511@gmail.com
+- LinkedIn: add your link here
